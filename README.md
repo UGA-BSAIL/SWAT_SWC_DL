@@ -1,4 +1,4 @@
-# 22-SWAT_SWC_E
+# 22-SWAT_SWC_DL
 
 # SWAT-Informed Deep Learning Framework for Soil Water Prediction
 
